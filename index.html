@@ -1,51 +1,69 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TecTeamLab | Web Development, AI, Cloud & Industrial Engineering</title>
-    <meta name="description" content="TecTeamLab delivers web development, AI automation, cloud migration, data processing, QA/testing, GDPR consulting, and industrial engineering services (SCADA/PLC, CAD/CAM, CNC, thermodynamics).">
+    <title>Ingeniería y Mantenimiento Industrial en Alicante | TecTeamLab</title>
+    <meta name="description" content="Ingeniería y mantenimiento industrial en Alicante: auditoría de máquinas, mantenimiento preventivo, SCADA y automatización PLC (Siemens), CAD/CAM, CNC y modernización. Asesores de Tecnología Comercial, más de 28 años de experiencia.">
     <link rel="canonical" href="https://tecteamlab.eu/">
     <link rel="alternate" hreflang="x-default" href="https://tecteamlab.eu/">
+    <link rel="alternate" hreflang="es" href="https://tecteamlab.eu/?lang=es">
     <link rel="alternate" hreflang="en" href="https://tecteamlab.eu/?lang=en">
     <link rel="alternate" hreflang="fr" href="https://tecteamlab.eu/?lang=fr">
-    <link rel="alternate" hreflang="es" href="https://tecteamlab.eu/?lang=es">
     <link rel="alternate" hreflang="ar" href="https://tecteamlab.eu/?lang=ar">
     <meta name="robots" content="index,follow">
     <meta name="theme-color" content="#0b1a2b">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TecTeamLab">
-    <meta property="og:title" content="TecTeamLab | Web Development, AI, Cloud & Industrial Engineering">
-    <meta property="og:description" content="Web development, AI automation, cloud migration, data processing, QA/testing, GDPR consulting, and industrial engineering services.">
+    <meta property="og:title" content="Ingeniería y Mantenimiento Industrial en Alicante | TecTeamLab">
+    <meta property="og:description" content="Auditoría de máquinas, mantenimiento preventivo, SCADA y automatización PLC (Siemens), CAD/CAM, CNC y modernización. Alicante y toda España.">
     <meta property="og:url" content="https://tecteamlab.eu/">
     <meta property="og:image" content="https://tecteamlab.eu/logo.svg">
-    <meta property="og:locale" content="en_US">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="fr_FR">
-    <meta property="og:locale:alternate" content="es_ES">
     <meta property="og:locale:alternate" content="ar_AR">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="TecTeamLab | Web Development, AI, Cloud & Industrial Engineering">
-    <meta name="twitter:description" content="Web development, AI automation, cloud migration, data processing, QA/testing, GDPR consulting, and industrial engineering services.">
+    <meta name="twitter:title" content="Ingeniería y Mantenimiento Industrial en Alicante | TecTeamLab">
+    <meta name="twitter:description" content="Auditoría de máquinas, mantenimiento preventivo, SCADA y automatización PLC (Siemens), CAD/CAM, CNC y modernización. Alicante y toda España.">
     <meta name="twitter:image" content="https://tecteamlab.eu/logo.svg">
 
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
-            "@type": "Organization",
+            "@type": "LocalBusiness",
             "name": "TecTeamLab",
+            "legalName": "Asesores de Tecnología Comercial",
+            "description": "Ingeniería y mantenimiento industrial en Alicante: auditoría de máquinas, mantenimiento preventivo, SCADA y automatización PLC (Siemens), CAD/CAM, CNC y modernización.",
             "url": "https://tecteamlab.eu/",
             "logo": "https://tecteamlab.eu/logo.svg",
             "email": "contact@tecteamlab.eu",
             "telephone": "+34 614 211 644",
+            "foundingDate": "1998",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Alicante",
+                "addressRegion": "Comunidad Valenciana",
+                "addressCountry": "ES"
+            },
+            "areaServed": ["Alicante", "Comunidad Valenciana", "España"],
+            "knowsAbout": [
+                "mantenimiento industrial",
+                "mantenimiento preventivo",
+                "SCADA",
+                "automatización PLC Siemens (TIA Portal)",
+                "CAD/CAM",
+                "CNC"
+            ],
             "sameAs": [],
             "contactPoint": [{
                 "@type": "ContactPoint",
                 "contactType": "sales",
                 "email": "contact@tecteamlab.eu",
                 "telephone": "+34 614 211 644",
-                "availableLanguage": ["en", "fr", "es", "ar"]
+                "availableLanguage": ["es", "en", "fr", "ar"]
             }]
         }
     </script>
@@ -55,67 +73,153 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Roboto:wght@300;400&family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <style>
-        .irpf-service-cta-wrap {
+        .section-lead {
+            max-width: 900px;
+            margin: 8px 0 24px;
+            opacity: .9;
+            line-height: 1.7;
+        }
+
+        .subsection-title {
+            margin: 38px 0 14px;
+            font-size: clamp(1.15rem, 1.6vw, 1.5rem);
+        }
+
+        .tiers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .tier-card {
+            padding: 20px 22px;
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, .10);
+            background: rgba(255, 255, 255, .04);
+        }
+
+        .tier-step {
+            display: inline-block;
+            font-size: .75rem;
+            font-weight: 800;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+            opacity: .75;
+        }
+
+        .tier-card h3 {
+            margin: 8px 0 6px;
+            font-size: 1.05rem;
+        }
+
+        .tier-card p {
+            margin: 0;
+            opacity: .9;
+            line-height: 1.6;
+        }
+
+        .sectors-band {
+            margin: 30px 0 10px;
+            padding: 20px 24px;
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, .12);
+            background: rgba(0, 0, 0, .18);
+        }
+
+        .sectors-band h3 {
+            margin: 0 0 8px;
+        }
+
+        .sectors-band p {
+            margin: 0;
+            opacity: .9;
+            line-height: 1.7;
+        }
+
+        .project-result {
+            margin: 8px 0 0;
+            font-weight: 600;
+            opacity: .95;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 30px;
+            align-items: start;
+            text-align: left;
+        }
+
+        @media (max-width: 860px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .contact-form {
+            display: grid;
+            gap: 14px;
+        }
+
+        .contact-form label {
+            display: grid;
+            gap: 6px;
+            font-size: .88rem;
+            font-weight: 600;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
             width: 100%;
-            display: flex;
-            justify-content: center;
-            margin: 26px 0 18px;
+            padding: 12px 14px;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, .18);
+            background: rgba(255, 255, 255, .06);
+            color: inherit;
+            font: inherit;
+            font-weight: 400;
         }
 
-        .irpf-cta-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: min(980px, 100%);
+        .contact-form textarea {
             min-height: 130px;
-            padding: 28px 34px;
-            border-radius: 18px;
-            font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-            font-weight: 900;
-            font-size: clamp(18px, 2.1vw, 30px);
-            letter-spacing: .2px;
-            text-decoration: none;
-            text-align: center;
+            resize: vertical;
+        }
+
+        .contact-form .consent {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            font-size: .82rem;
+            font-weight: 400;
+            opacity: .9;
+        }
+
+        .contact-form .consent input {
+            width: auto;
+            margin-top: 3px;
+        }
+
+        .contact-form button[type="submit"] {
+            padding: 14px 18px;
+            border-radius: 12px;
+            border: 0;
+            font-weight: 800;
+            font-size: 1rem;
+            cursor: pointer;
             color: #061016;
-            background: linear-gradient(115deg, #1e90ff 0%, #00ffd5 45%, #39ff14 100%);
-            border: 2px solid rgba(255, 255, 255, .22);
-            box-shadow:
-                0 0 0 2px rgba(57, 255, 20, .18),
-                0 0 22px rgba(57, 255, 20, .38),
-                0 0 46px rgba(30, 144, 255, .32),
-                0 18px 55px rgba(0, 0, 0, .42);
-            transform: translateZ(0);
-            animation: irpfPulse 2.7s ease-in-out infinite;
+            background: linear-gradient(115deg, #1e90ff 0%, #00ffd5 60%, #39ff14 100%);
         }
 
-        .irpf-cta-btn:hover {
-            filter: brightness(1.02);
-            box-shadow:
-                0 0 0 2px rgba(57, 255, 20, .26),
-                0 0 28px rgba(57, 255, 20, .48),
-                0 0 60px rgba(30, 144, 255, .40),
-                0 22px 70px rgba(0, 0, 0, .48);
-        }
-
-        .irpf-cta-btn:active {
+        .contact-form button[type="submit"]:active {
             transform: scale(.99);
         }
 
-        @keyframes irpfPulse {
-            0%, 100% {
-                transform: scale(1);
-                filter: saturate(1);
-            }
-            50% {
-                transform: scale(1.016);
-                filter: saturate(1.10);
-            }
+        .footer-links a {
+            text-decoration: none;
         }
 
-        @media (prefers-reduced-motion: reduce) {
-            .irpf-cta-btn {
-                animation: none;
-            }
+        .footer-links a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
@@ -125,83 +229,105 @@
         <div class="container">
             <img src="logo.svg" alt="TecTeamLab" class="logo">
             <nav class="nav">
-                <a href="#services" data-i18n="nav_services">Services</a>
-                <a href="#portfolio" data-i18n="nav_portfolio">Portfolio</a>
-                <a href="#contact" class="cta-btn" data-i18n="nav_contact">Contact</a>
+                <a href="#services" data-i18n="nav_services">Servicios</a>
+                <a href="#industria" data-i18n="nav_industry">Industria</a>
+                <a href="#portfolio" data-i18n="nav_portfolio">Proyectos</a>
+                <a href="#contact" class="cta-btn" data-i18n="nav_contact">Contacto</a>
             </nav>
             <div class="lang-switcher">
-                <button class="lang-btn active" data-lang="en">EN</button>
+                <button class="lang-btn active" data-lang="es">ES</button>
+                <button class="lang-btn" data-lang="en">EN</button>
                 <button class="lang-btn" data-lang="fr">FR</button>
-                <button class="lang-btn" data-lang="es">ES</button>
                 <button class="lang-btn" data-lang="ar">AR</button>
             </div>
         </div>
     </header>
 
-    <!-- BANNIÈRE OFFRE SPÉCIALE -->
-    <div class="promo-banner">
-        <div class="container">
-            <div class="promo-content">
-                <div class="promo-icon">⚡</div>
-                <div class="promo-text">
-                    <h3 class="promo-title" data-i18n="promo_title">Website Creation from 169€ (domain and hosting included)</h3>
-                    <p class="promo-subtitle" data-i18n="promo_subtitle">And only 4.8€/month to manage from year 2 • No commitment • Cancel anytime</p>
-                </div>
-                <a href="pack-cafe.html" class="promo-btn" data-i18n="promo_btn">Discover the offer</a>
-            </div>
-        </div>
-    </div>
-
     <!-- Hero Section -->
     <section class="hero">
         <div class="container">
-            <h1 class="hero-title" data-i18n="hero_title">Tech Solutions for Tomorrow</h1>
-            <p class="hero-subtitle" data-i18n="hero_subtitle">AI Development, Web Apps & Cloud Migration</p>
-            <a href="#contact" class="hero-cta" data-i18n="hero_cta">Get Started</a>
+            <h1 class="hero-title" data-i18n="hero_title">Ingeniería y mantenimiento industrial: menos averías, más producción</h1>
+            <p class="hero-subtitle" data-i18n="hero_subtitle">Auditoría de máquinas, mantenimiento preventivo, SCADA y automatización PLC (Siemens), CAD/CAM y CNC. Modernizamos su planta en Alicante y toda España.</p>
+            <a href="#contact" class="hero-cta" data-i18n="hero_cta">Solicitar auditoría de máquina</a>
         </div>
     </section>
 
     <!-- Services -->
     <section id="services" class="services">
         <div class="container">
-            <h2 class="section-title" data-i18n="services_title">Our Services</h2>
-            <div class="irpf-service-cta-wrap">
-                <a
-                    class="irpf-cta-btn"
-                    href="https://conta-anual-xygs.vercel.app/?utm_source=tecteamlab.eu&utm_medium=services&utm_campaign=irpf_2025"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    data-i18n="irpf_cta_text"
-                >
-                    Declaración Anual Personas Físicas 2025
-                </a>
-            </div>
-            <div class="services-grid">
+            <h2 class="section-title" data-i18n="industry_title">Ingeniería y mantenimiento industrial</h2>
+            <p class="section-lead" data-i18n="industry_intro">Más de 28 años manteniendo y modernizando máquinas y líneas de producción en Alicante y toda España. Trabajamos por niveles: desde el diagnóstico hasta la modernización completa.</p>
+
+            <div id="industria" class="services-grid">
                 <div class="service-card">
-                    <div class="service-icon">🚀</div>
-                    <h3 data-i18n="service1_title">Web Development</h3>
-                    <p data-i18n="service1_desc">Modern websites and web applications with cutting-edge technologies</p>
+                    <div class="service-icon">🔧</div>
+                    <h3 data-i18n="service_ind1_title">Auditoría y mantenimiento preventivo por máquina</h3>
+                    <p data-i18n="service_ind1_desc">Diagnóstico del estado real de cada máquina y plan de mantenimiento preventivo y predictivo para reducir las paradas no planificadas.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3 data-i18n="service_ind2_title">Seguimiento de producción: paradas y stocks</h3>
+                    <p data-i18n="service_ind2_desc">Control en tiempo real de la producción, los tiempos de parada y el consumo de materiales, con trazabilidad y avisos automáticos.</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">⚙️</div>
-                    <h3 data-i18n="service2_title">Data Processing</h3>
-                    <p data-i18n="service2_desc">Scraping, ETL pipelines, and intelligent automation</p>
+                    <h3 data-i18n="service_ind3_title">Dossier técnico y modernización</h3>
+                    <p data-i18n="service_ind3_desc">Retrofit de máquinas existentes y modernización completa: PLC Siemens (TIA Portal), SCADA, planos eléctricos y dossier técnico.</p>
+                </div>
+            </div>
+
+            <h3 class="subsection-title" data-i18n="tiers_title">Nuestro método en 3 niveles</h3>
+            <div class="tiers-grid">
+                <div class="tier-card">
+                    <span class="tier-step" data-i18n="tier1_step">Nivel 1</span>
+                    <h3 data-i18n="tier1_title">Diagnóstico y mantenimiento</h3>
+                    <p data-i18n="tier1_desc">Auditoría por máquina, plan de mantenimiento preventivo y reducción de averías.</p>
+                </div>
+                <div class="tier-card">
+                    <span class="tier-step" data-i18n="tier2_step">Nivel 2</span>
+                    <h3 data-i18n="tier2_title">Producción y datos</h3>
+                    <p data-i18n="tier2_desc">Seguimiento de OEE (TRS), paradas y stocks en tiempo real, sin tocar sus autómatas.</p>
+                </div>
+                <div class="tier-card">
+                    <span class="tier-step" data-i18n="tier3_step">Nivel 3</span>
+                    <h3 data-i18n="tier3_title">Dossier y modernización</h3>
+                    <p data-i18n="tier3_desc">Retrofit, PLC/SCADA, planos y dossier técnico hasta la máquina modernizada y conforme.</p>
+                </div>
+            </div>
+
+            <div class="sectors-band">
+                <h3 data-i18n="sectors_title">Dónde trabajamos</h3>
+                <p data-i18n="sectors_desc">Alicante y Comunidad Valenciana. Sectores: canteras y áridos, extracción, transformación de materiales y talleres mecánicos.</p>
+            </div>
+
+            <h2 class="section-title" data-i18n="digital_title">Soluciones digitales</h2>
+            <p class="section-lead" data-i18n="digital_intro">Cuando el proyecto lo requiere, aportamos software a medida, tratamiento de datos e inteligencia artificial.</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3 data-i18n="service1_title">Desarrollo Web</h3>
+                    <p data-i18n="service1_desc">Sitios modernos y aplicaciones web con tecnologías de última generación</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3 data-i18n="service2_title">Procesamiento de Datos</h3>
+                    <p data-i18n="service2_desc">Scraping, pipelines ETL y automatización inteligente</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">🔌</div>
                     <h3 data-i18n="service3_title">Testing & QA</h3>
-                    <p data-i18n="service3_desc">Automated testing, CI/CD integration, quality assurance</p>
+                    <p data-i18n="service3_desc">Testing automatizado, integración CI/CD y control de calidad</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">🛡️</div>
-                    <h3 data-i18n="service4_title">GDPR Consulting</h3>
-                    <p data-i18n="service4_desc">Data compliance and privacy regulation expertise</p>
+                    <h3 data-i18n="service4_title">Consultoría RGPD</h3>
+                    <p data-i18n="service4_desc">Cumplimiento de datos y experiencia en privacidad</p>
                 </div>
                 <div class="service-card">
                     <div class="service-icon">🧪</div>
-                    <h3 data-i18n="lab_card_title">Le Laboratoire TechTeamLab – R&amp;D &amp; Preuves de Concept (POC)</h3>
-                    <p data-i18n="lab_card_desc">Découvrez nos simulations industrielles en temps réel et nos démonstrateurs d'Intelligence Artificielle appliquée à la maintenance. Voyez comment nous transformons les données de vos machines sans intrusion.</p>
-                    <a href="/lab/" class="cta-btn" data-i18n="lab_card_cta">Accéder au Lab ➔</a>
+                    <h3 data-i18n="lab_card_title">🏭 Laboratorio TecTeamLab – I+D y Pruebas de Concepto (POC)</h3>
+                    <p data-i18n="lab_card_desc">Descubra nuestras simulaciones industriales en tiempo real y demostradores de IA aplicada al mantenimiento. Vea cómo transformamos los datos de sus máquinas sin intrusión.</p>
+                    <a href="/lab/" class="cta-btn" data-i18n="lab_card_cta">Acceder al Lab ➔</a>
                 </div>
             </div>
         </div>
@@ -210,11 +336,55 @@
     <!-- Portfolio -->
     <section id="portfolio" class="portfolio">
         <div class="container">
-            <h2 class="section-title" data-i18n="portfolio_title">Recent Projects</h2>
+            <h2 class="section-title" data-i18n="portfolio_title">Proyectos Recientes</h2>
             <div class="portfolio-grid">
                 <div class="portfolio-item">
-                    <h3 data-i18n="project1_title">Azure Migration Tool</h3>
-                    <p data-i18n="project1_desc">Automated Blob Storage to SharePoint migration system</p>
+                    <h3 data-i18n="project4_title">Automatización y SCADA (automatización industrial)</h3>
+                    <p data-i18n="project4_desc">Diseño y programación de una línea de producción automatizada.</p>
+                    <p data-i18n="project4_solve">Resuelve: optimización de procesos, control en tiempo real y reducción de paradas.</p>
+                    <p class="project-result" data-i18n="project4_result">Resultado: menos paradas no planificadas y mantenimiento planificado en lugar de correctivo.</p>
+                    <div class="tech-tags">
+                        <span>PLC Siemens (TIA Portal)</span>
+                        <span>SCADA / HMI</span>
+                        <span>Automatización</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <h3 data-i18n="project5_title">Ingeniería mecánica y diseño 3D (CAD/CAM)</h3>
+                    <p data-i18n="project5_desc">Diseño integral de máquinas industriales con documentación técnica.</p>
+                    <p data-i18n="project5_solve">Resuelve: convierte requisitos funcionales en una máquina lista para fabricar.</p>
+                    <p class="project-result" data-i18n="project5_result">Resultado: del requisito funcional al plano de fabricación, sin reprocesos.</p>
+                    <div class="tech-tags">
+                        <span>Modelling 3D</span>
+                        <span>DWG</span>
+                        <span>RDM</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <h3 data-i18n="project6_title">Del diseño virtual a la fabricación digital (CNC e impresión 3D)</h3>
+                    <p data-i18n="project6_desc">Preparación y optimización de piezas complejas para fabricación asistida por ordenador.</p>
+                    <p data-i18n="project6_solve">Resuelve: transición fluida del diseño virtual a la producción sin errores de tolerancia.</p>
+                    <p class="project-result" data-i18n="project6_result">Resultado: piezas fabricadas a la primera, sin errores de tolerancia.</p>
+                    <div class="tech-tags">
+                        <span>G-code</span>
+                        <span>STL</span>
+                        <span>CNC / Fresadoras</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <h3 data-i18n="project7_title">Fluidos, termodinámica y cableado industrial (instalaciones industriales)</h3>
+                    <p data-i18n="project7_desc">Estudio térmico y planos de cableado, incluyendo auditoría y corrección de redes existentes.</p>
+                    <p data-i18n="project7_solve">Resuelve: eficiencia energética, cumplimiento normativo y redes eléctricas e hidráulicas seguras.</p>
+                    <p class="project-result" data-i18n="project7_result">Resultado: instalaciones más eficientes, seguras y conformes con la normativa.</p>
+                    <div class="tech-tags">
+                        <span>Termodinámica</span>
+                        <span>Estudios de fluidos</span>
+                        <span>Cableado industrial</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <h3 data-i18n="project1_title">Herramienta de migración Azure</h3>
+                    <p data-i18n="project1_desc">Migración automatizada de Blob Storage a SharePoint</p>
                     <div class="tech-tags">
                         <span>Python</span>
                         <span>Azure SDK</span>
@@ -222,61 +392,21 @@
                     </div>
                 </div>
                 <div class="portfolio-item">
-                    <h3 data-i18n="project2_title">Automated CRM</h3>
-                    <p data-i18n="project2_desc">SQLite-based client and deal tracking system</p>
+                    <h3 data-i18n="project2_title">CRM automatizado</h3>
+                    <p data-i18n="project2_desc">Seguimiento de clientes y oportunidades basado en SQLite</p>
                     <div class="tech-tags">
                         <span>SQLite</span>
                         <span>Python</span>
-                        <span>Email Integration</span>
+                        <span>Integración Email</span>
                     </div>
                 </div>
                 <div class="portfolio-item">
-                    <h3 data-i18n="project3_title">Data Extraction</h3>
-                    <p data-i18n="project3_desc">Telegram quiz data extraction to Excel automation</p>
+                    <h3 data-i18n="project3_title">Extracción de datos</h3>
+                    <p data-i18n="project3_desc">Automatización de extracción de quizzes de Telegram a Excel</p>
                     <div class="tech-tags">
                         <span>Telegram API</span>
                         <span>Pandas</span>
                         <span>REST APIs</span>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <h3 data-i18n="project4_title">Automatisation &amp; SCADA (Industrial Automation)</h3>
-                    <p data-i18n="project4_desc">Conception et programmation d'une ligne de production automatisée.</p>
-                    <p data-i18n="project4_solve">Résout : optimisation des processus, contrôle en temps réel et réduction des temps d'arrêt industriels.</p>
-                    <div class="tech-tags">
-                        <span>PLC Siemens</span>
-                        <span>Studio 5000 (Rockwell)</span>
-                        <span>SCADA / HMI</span>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <h3 data-i18n="project5_title">Ingénierie Mécanique &amp; Conception 3D (Mechanical Design &amp; CAD/CAM)</h3>
-                    <p data-i18n="project5_desc">Conception complète de machines industrielles avec dossiers techniques.</p>
-                    <p data-i18n="project5_solve">Résout : transformation d'un besoin fonctionnel en une machine prête à être fabriquée.</p>
-                    <div class="tech-tags">
-                        <span>Modélisation 3D</span>
-                        <span>DWG</span>
-                        <span>RDM</span>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <h3 data-i18n="project6_title">Du Virtuel à la Fabrication Numérique (CNC &amp; Impression 3D)</h3>
-                    <p data-i18n="project6_desc">Préparation et optimisation de pièces complexes pour la fabrication assistée par ordinateur.</p>
-                    <p data-i18n="project6_solve">Résout : transition fluide entre le design virtuel et la production physique sans erreur de tolérance.</p>
-                    <div class="tech-tags">
-                        <span>G-code</span>
-                        <span>STL</span>
-                        <span>CNC / Routeurs</span>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <h3 data-i18n="project7_title">Systèmes Fluides, Thermodynamique &amp; Câblage (Industrial Utilities)</h3>
-                    <p data-i18n="project7_desc">Étude thermique et plan de câblage d'une installation industrielle, incluant l'audit et la correction des réseaux existants.</p>
-                    <p data-i18n="project7_solve">Résout : amélioration de l'efficacité énergétique, mise aux normes et sécurisation des réseaux électriques et hydrauliques.</p>
-                    <div class="tech-tags">
-                        <span>Thermodynamique</span>
-                        <span>Études de fluides</span>
-                        <span>Câblage industriel</span>
                     </div>
                 </div>
             </div>
@@ -286,11 +416,47 @@
     <!-- Contact -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2 class="section-title" data-i18n="contact_title">Get in Touch</h2>
-            <div class="contact-info">
-                <p><strong data-i18n="contact_email">Email:</strong> <a href="mailto:contact@tecteamlab.eu">contact@tecteamlab.eu</a></p>
-                <p><strong data-i18n="contact_phone">Phone:</strong> <a href="tel:+34614211644">+34 614 211 644</a></p>
-                <p><strong data-i18n="contact_linkedin_label">LinkedIn:</strong> <a href="https://www.linkedin.com/posts/karim-kasmi-eng_industrie50-automation-maintenancepredictive-ugcPost-7468579497823461376-GqJW/?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAAALELt4BoF_-Qjfbg0YmbSer4WcxLVo9B3w&amp;lipi=urn%3Ali%3Apage%3Ad_flagship3_messaging_conversation_detail%3BR9yRC92sR3GHYIPoUfWI4w%3D%3D" target="_blank" rel="noopener noreferrer" data-i18n="contact_linkedin_cta">Voir le post</a></p>
+            <h2 class="section-title" data-i18n="contact_title">Contacto</h2>
+            <p class="section-lead" data-i18n="contact_intro">Cuéntenos su necesidad y le proponemos una auditoría de máquina. Respondemos en 24-48 h laborables.</p>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 data-i18n="contact_info_title">Contacto directo</h3>
+                    <p><strong data-i18n="contact_email">Email:</strong> <a href="mailto:contact@tecteamlab.eu">contact@tecteamlab.eu</a></p>
+                    <p><strong data-i18n="contact_phone">Teléfono:</strong> <a href="tel:+34614211644">+34 614 211 644</a></p>
+                    <p><strong data-i18n="contact_address_label">Dirección:</strong> <span data-i18n="contact_address">Asesores de Tecnología Comercial · Alicante, España</span></p>
+                    <p><strong data-i18n="contact_linkedin_label">LinkedIn:</strong> <a href="https://www.linkedin.com/posts/karim-kasmi-eng_industrie50-automation-maintenancepredictive-ugcPost-7468579497823461376-GqJW/?utm_source=share&amp;utm_medium=member_desktop&amp;rcm=ACoAAALELt4BoF_-Qjfbg0YmbSer4WcxLVo9B3w&amp;lipi=urn%3Ali%3Apage%3Ad_flagship3_messaging_conversation_detail%3BR9yRC92sR3GHYIPoUfWI4w%3D%3D" target="_blank" rel="noopener noreferrer" data-i18n="contact_linkedin_cta">Ver la publicación</a></p>
+                </div>
+                <form id="contact-form" class="contact-form" novalidate>
+                    <label>
+                        <span data-i18n="form_name">Nombre</span>
+                        <input type="text" name="name" autocomplete="name" required>
+                    </label>
+                    <label>
+                        <span data-i18n="form_company">Empresa</span>
+                        <input type="text" name="company" autocomplete="organization">
+                    </label>
+                    <label>
+                        <span data-i18n="form_email">Email</span>
+                        <input type="email" name="email" autocomplete="email" required>
+                    </label>
+                    <label>
+                        <span data-i18n="form_phone">Teléfono</span>
+                        <input type="tel" name="phone" autocomplete="tel">
+                    </label>
+                    <label>
+                        <span data-i18n="form_machine">Máquina o necesidad</span>
+                        <input type="text" name="machine" data-i18n="form_machine_ph" data-i18n-attr="placeholder" placeholder="Ej.: grupo frigorífico, línea de envasado, centro CNC...">
+                    </label>
+                    <label>
+                        <span data-i18n="form_message">Mensaje</span>
+                        <textarea name="message" required></textarea>
+                    </label>
+                    <label class="consent">
+                        <input type="checkbox" name="consent" required>
+                        <span data-i18n="form_consent">Acepto que mis datos se usen para responder a esta solicitud (Política de privacidad).</span>
+                    </label>
+                    <button type="submit" data-i18n="form_submit">Enviar solicitud</button>
+                </form>
             </div>
         </div>
     </section>
@@ -298,10 +464,38 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p data-i18n="footer_text">&copy; 2026 TecTeamLab - Tech Solutions & Innovation</p>
+            <p class="footer-company" data-i18n="footer_company">Asesores de Tecnología Comercial · Alicante (España) · +34 614 211 644</p>
+            <p class="footer-exp" data-i18n="footer_exp">Más de 28 años de experiencia en ingeniería y mantenimiento industrial.</p>
+            <p class="footer-links">
+                <a href="aviso-legal.html" data-i18n="footer_legal">Aviso legal</a>
+                <span> · </span>
+                <a href="privacidad.html" data-i18n="footer_privacy">Política de privacidad</a>
+                <span> · </span>
+                <a href="pack-cafe.html" data-i18n="footer_web">Creación de webs desde 169 €</a>
+            </p>
+            <p data-i18n="footer_text">&copy; 2026 TecTeamLab - Ingeniería y mantenimiento industrial</p>
         </div>
     </footer>
 
-    <script src="translations.js?v=4"></script>
+    <script src="translations.js?v=5"></script>
+    <script>
+        document.getElementById("contact-form")?.addEventListener("submit", function (e) {
+            e.preventDefault();
+            const f = e.target;
+            const get = (n) => (f.elements[n] ? f.elements[n].value : "");
+            const subject = encodeURIComponent(
+                "[Web] " + (get("machine") || "Consulta") + " - " + (get("company") || get("name"))
+            );
+            const body = encodeURIComponent(
+                "Nombre: " + get("name") + "\n" +
+                "Empresa: " + get("company") + "\n" +
+                "Email: " + get("email") + "\n" +
+                "Teléfono: " + get("phone") + "\n" +
+                "Máquina o necesidad: " + get("machine") + "\n\n" +
+                get("message")
+            );
+            window.location.href = "mailto:contact@tecteamlab.eu?subject=" + subject + "&body=" + body;
+        });
+    </script>
 </body>
 </html>
