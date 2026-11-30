@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 48" width="250" height="48" role="img" aria-label="TecTeamLab">
+  <defs>
+    <linearGradient id="ttGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffc247"/>
+      <stop offset="1" stop-color="#ff7a18"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(2,4)">
+    <polygon points="20,1 37,10.5 37,29.5 20,39 3,29.5 3,10.5"
+             fill="none" stroke="url(#ttGrad)" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="20" cy="20" r="6.5" fill="none" stroke="url(#ttGrad)" stroke-width="3"/>
+    <path d="M20 8.5v5M20 26.5v5M8.5 20h5M26.5 20h5"
+          stroke="url(#ttGrad)" stroke-width="2.4" stroke-linecap="round" opacity=".7"/>
+  </g>
+  <text x="52" y="32.5" font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif"
+        font-size="25" fill="#eaf2ff">
+    <tspan font-weight="300">Tec</tspan><tspan font-weight="800">Team</tspan><tspan font-weight="800" fill="#ffb020">Lab</tspan>
+  </text>
+</svg>

@@ -7,7 +7,7 @@
     <meta name="description" content="Ingeniería y mantenimiento industrial en Alicante: auditoría de máquinas, mantenimiento preventivo, SCADA y automatización PLC (Siemens), CAD/CAM, CNC y modernización. Asesores de Tecnología Comercial, más de 28 años de experiencia.">
     <link rel="canonical" href="https://tecteamlab.eu/">
     <link rel="alternate" hreflang="x-default" href="https://tecteamlab.eu/">
-    <link rel="alternate" hreflang="es" href="https://tecteamlab.eu/?lang=es">
+    <link rel="alternate" hreflang="es" href="https://tecteamlab.eu/">
     <link rel="alternate" hreflang="en" href="https://tecteamlab.eu/?lang=en">
     <link rel="alternate" hreflang="fr" href="https://tecteamlab.eu/?lang=fr">
     <link rel="alternate" hreflang="ar" href="https://tecteamlab.eu/?lang=ar">
@@ -19,7 +19,10 @@
     <meta property="og:title" content="Ingeniería y Mantenimiento Industrial en Alicante | TecTeamLab">
     <meta property="og:description" content="Auditoría de máquinas, mantenimiento preventivo, SCADA y automatización PLC (Siemens), CAD/CAM, CNC y modernización. Alicante y toda España.">
     <meta property="og:url" content="https://tecteamlab.eu/">
-    <meta property="og:image" content="https://tecteamlab.eu/logo.svg">
+    <meta property="og:image" content="https://tecteamlab.eu/og-image.jpg">
+    <meta property="og:image:width" content="1376">
+    <meta property="og:image:height" content="768">
+    <meta property="og:image:alt" content="Ingeniería y mantenimiento industrial — TecTeamLab">
     <meta property="og:locale" content="es_ES">
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="fr_FR">
@@ -28,7 +31,8 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Ingeniería y Mantenimiento Industrial en Alicante | TecTeamLab">
     <meta name="twitter:description" content="Auditoría de máquinas, mantenimiento preventivo, SCADA y automatización PLC (Siemens), CAD/CAM, CNC y modernización. Alicante y toda España.">
-    <meta name="twitter:image" content="https://tecteamlab.eu/logo.svg">
+    <meta name="twitter:image" content="https://tecteamlab.eu/og-image.jpg">
+    <meta name="twitter:image:alt" content="Ingeniería y mantenimiento industrial — TecTeamLab">
 
     <script type="application/ld+json">
         {
@@ -38,7 +42,8 @@
             "legalName": "Asesores de Tecnología Comercial",
             "description": "Ingeniería y mantenimiento industrial en Alicante: auditoría de máquinas, mantenimiento preventivo, SCADA y automatización PLC (Siemens), CAD/CAM, CNC y modernización.",
             "url": "https://tecteamlab.eu/",
-            "logo": "https://tecteamlab.eu/logo.svg",
+            "logo": "https://tecteamlab.eu/logo.svg?v=20261127",
+            "image": "https://tecteamlab.eu/og-image.jpg",
             "email": "contact@tecteamlab.eu",
             "telephone": "+34 614 211 644",
             "foundingDate": "1998",
@@ -67,167 +72,18 @@
             }]
         }
     </script>
-    <link rel="icon" type="image/svg+xml" href="logo-icon.svg">
+    <link rel="icon" type="image/svg+xml" href="logo-icon.svg?v=20261127">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Roboto:wght@300;400&family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <style>
-        .section-lead {
-            max-width: 900px;
-            margin: 8px 0 24px;
-            opacity: .9;
-            line-height: 1.7;
-        }
-
-        .subsection-title {
-            margin: 38px 0 14px;
-            font-size: clamp(1.15rem, 1.6vw, 1.5rem);
-        }
-
-        .tiers-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 20px;
-        }
-
-        .tier-card {
-            padding: 20px 22px;
-            border-radius: 14px;
-            border: 1px solid rgba(255, 255, 255, .10);
-            background: rgba(255, 255, 255, .04);
-        }
-
-        .tier-step {
-            display: inline-block;
-            font-size: .75rem;
-            font-weight: 800;
-            letter-spacing: .08em;
-            text-transform: uppercase;
-            opacity: .75;
-        }
-
-        .tier-card h3 {
-            margin: 8px 0 6px;
-            font-size: 1.05rem;
-        }
-
-        .tier-card p {
-            margin: 0;
-            opacity: .9;
-            line-height: 1.6;
-        }
-
-        .sectors-band {
-            margin: 30px 0 10px;
-            padding: 20px 24px;
-            border-radius: 14px;
-            border: 1px solid rgba(255, 255, 255, .12);
-            background: rgba(0, 0, 0, .18);
-        }
-
-        .sectors-band h3 {
-            margin: 0 0 8px;
-        }
-
-        .sectors-band p {
-            margin: 0;
-            opacity: .9;
-            line-height: 1.7;
-        }
-
-        .project-result {
-            margin: 8px 0 0;
-            font-weight: 600;
-            opacity: .95;
-        }
-
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr 1.2fr;
-            gap: 30px;
-            align-items: start;
-            text-align: left;
-        }
-
-        @media (max-width: 860px) {
-            .contact-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        .contact-form {
-            display: grid;
-            gap: 14px;
-        }
-
-        .contact-form label {
-            display: grid;
-            gap: 6px;
-            font-size: .88rem;
-            font-weight: 600;
-        }
-
-        .contact-form input,
-        .contact-form textarea {
-            width: 100%;
-            padding: 12px 14px;
-            border-radius: 10px;
-            border: 1px solid rgba(255, 255, 255, .18);
-            background: rgba(255, 255, 255, .06);
-            color: inherit;
-            font: inherit;
-            font-weight: 400;
-        }
-
-        .contact-form textarea {
-            min-height: 130px;
-            resize: vertical;
-        }
-
-        .contact-form .consent {
-            display: flex;
-            gap: 10px;
-            align-items: flex-start;
-            font-size: .82rem;
-            font-weight: 400;
-            opacity: .9;
-        }
-
-        .contact-form .consent input {
-            width: auto;
-            margin-top: 3px;
-        }
-
-        .contact-form button[type="submit"] {
-            padding: 14px 18px;
-            border-radius: 12px;
-            border: 0;
-            font-weight: 800;
-            font-size: 1rem;
-            cursor: pointer;
-            color: #061016;
-            background: linear-gradient(115deg, #1e90ff 0%, #00ffd5 60%, #39ff14 100%);
-        }
-
-        .contact-form button[type="submit"]:active {
-            transform: scale(.99);
-        }
-
-        .footer-links a {
-            text-decoration: none;
-        }
-
-        .footer-links a:hover {
-            text-decoration: underline;
-        }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Roboto:wght@300;400&family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Roboto:wght@300;400&family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="style.css?v=20261127-3">
 </head>
 <body>
     <!-- Header -->
     <header class="header">
         <div class="container">
-            <img src="logo.svg" alt="TecTeamLab" class="logo">
+            <img src="logo.svg?v=20261127" alt="TecTeamLab" class="logo">
             <nav class="nav">
                 <a href="#services" data-i18n="nav_services">Servicios</a>
                 <a href="#industria" data-i18n="nav_industry">Industria</a>
@@ -260,17 +116,37 @@
 
             <div id="industria" class="services-grid">
                 <div class="service-card">
-                    <div class="service-icon">🔧</div>
+                    <div class="service-icon service-icon--industrial" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14.7 6.3a5.5 5.5 0 0 0 7 6.8l-5.1 5.1a2.1 2.1 0 0 1-3-3l5.1-5.1a5.5 5.5 0 0 0-6.8-7l-3 3 3.2 3.2 3-3Z"/>
+                            <path d="m3 21 7.4-7.4"/>
+                            <circle cx="4.3" cy="19.7" r="1.3"/>
+                        </svg>
+                    </div>
                     <h3 data-i18n="service_ind1_title">Auditoría y mantenimiento preventivo por máquina</h3>
                     <p data-i18n="service_ind1_desc">Diagnóstico del estado real de cada máquina y plan de mantenimiento preventivo y predictivo para reducir las paradas no planificadas.</p>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">📊</div>
+                    <div class="service-icon service-icon--industrial" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3.5 20.5h17"/>
+                            <path d="M5.5 18V11h3v7M10.5 18V6h3v12M15.5 18v-5h3v5"/>
+                            <path d="m5.5 8 5-4 4 2 4-3"/>
+                            <path d="M16.5 3h2v2"/>
+                        </svg>
+                    </div>
                     <h3 data-i18n="service_ind2_title">Seguimiento de producción: paradas y stocks</h3>
                     <p data-i18n="service_ind2_desc">Control en tiempo real de la producción, los tiempos de parada y el consumo de materiales, con trazabilidad y avisos automáticos.</p>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">⚙️</div>
+                    <div class="service-icon service-icon--industrial" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M13.5 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9.5L13.5 3Z"/>
+                            <path d="M13 3v7h7M8 14h8M8 17h5"/>
+                            <circle cx="17.5" cy="16.5" r="2.2"/>
+                            <path d="M17.5 13.3v1M17.5 18.7v1M14.3 16.5h1M19.7 16.5h1"/>
+                        </svg>
+                    </div>
                     <h3 data-i18n="service_ind3_title">Dossier técnico y modernización</h3>
                     <p data-i18n="service_ind3_desc">Retrofit de máquinas existentes y modernización completa: PLC Siemens (TIA Portal), SCADA, planos eléctricos y dossier técnico.</p>
                 </div>
@@ -304,28 +180,58 @@
             <p class="section-lead" data-i18n="digital_intro">Cuando el proyecto lo requiere, aportamos software a medida, tratamiento de datos e inteligencia artificial.</p>
             <div class="services-grid">
                 <div class="service-card">
-                    <div class="service-icon">🚀</div>
+                    <div class="service-icon service-icon--digital" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="4" width="18" height="14" rx="2"/>
+                            <path d="M3 8h18M7 6h.01M10 6h.01M12 21h-4m2-3v3m5-9 2 2 3-4"/>
+                        </svg>
+                    </div>
                     <h3 data-i18n="service1_title">Desarrollo Web</h3>
                     <p data-i18n="service1_desc">Sitios modernos y aplicaciones web con tecnologías de última generación</p>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">⚙️</div>
+                    <div class="service-icon service-icon--digital" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                            <path d="M4 5v7c0 1.7 3.6 3 8 3 1.1 0 2.2-.1 3.2-.3M20 5v4"/>
+                            <path d="M4 12v7c0 1.7 3.6 3 8 3 1.1 0 2.1-.1 3-.3"/>
+                            <circle cx="18" cy="16" r="3"/>
+                            <path d="M18 14.5v1.7l1.1.7"/>
+                        </svg>
+                    </div>
                     <h3 data-i18n="service2_title">Procesamiento de Datos</h3>
                     <p data-i18n="service2_desc">Scraping, pipelines ETL y automatización inteligente</p>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">🔌</div>
+                    <div class="service-icon service-icon--digital" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/>
+                            <path d="m8.5 11.5 2.2 2.2 4.8-5"/>
+                        </svg>
+                    </div>
                     <h3 data-i18n="service3_title">Testing & QA</h3>
                     <p data-i18n="service3_desc">Testing automatizado, integración CI/CD y control de calidad</p>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">🛡️</div>
+                    <div class="service-icon service-icon--digital" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="5" y="10" width="14" height="11" rx="2"/>
+                            <path d="M8 10V7a4 4 0 1 1 8 0v3"/>
+                            <circle cx="12" cy="15" r="1"/>
+                            <path d="M12 16v2"/>
+                        </svg>
+                    </div>
                     <h3 data-i18n="service4_title">Consultoría RGPD</h3>
                     <p data-i18n="service4_desc">Cumplimiento de datos y experiencia en privacidad</p>
                 </div>
                 <div class="service-card">
-                    <div class="service-icon">🧪</div>
-                    <h3 data-i18n="lab_card_title">🏭 Laboratorio TecTeamLab – I+D y Pruebas de Concepto (POC)</h3>
+                    <div class="service-icon service-icon--industrial" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 3h6M10 3v6l-5.5 9.2A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.8L14 9V3"/>
+                            <path d="M7.5 16h9M10 13h.01M14 18h.01"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="lab_card_title">Laboratorio TecTeamLab – I+D y Pruebas de Concepto (POC)</h3>
                     <p data-i18n="lab_card_desc">Descubra nuestras simulaciones industriales en tiempo real y demostradores de IA aplicada al mantenimiento. Vea cómo transformamos los datos de sus máquinas sin intrusión.</p>
                     <a href="/lab/" class="cta-btn" data-i18n="lab_card_cta">Acceder al Lab ➔</a>
                 </div>
@@ -338,6 +244,32 @@
         <div class="container">
             <h2 class="section-title" data-i18n="portfolio_title">Proyectos Recientes</h2>
             <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <h3 data-i18n="project9_title">Planta de oro sin cianuro (simulación y dimensionado)</h3>
+                    <p data-i18n="project9_desc">Simulador interactivo, revisión técnica y vídeo explicativo de un proceso físico de recuperación de oro, para un cliente alemán.</p>
+                    <p data-i18n="project9_solve">Resuelve: hacer comprensible y verificable para inversores un proceso sin químicos: capacidad real de los equipos, efecto del triaje XRT e hipótesis pendientes de validar.</p>
+                    <p class="project-result" data-i18n="project9_result">Resultado: capacidad realista de la planta (14 t/h en lugar de 20 t/h), errores de cálculo corregidos antes de la presentación y plan de ensayos para validar recuperación y XRT.</p>
+                    <div class="tech-tags">
+                        <span data-i18n="project9_tag1">Metalurgia</span>
+                        <span data-i18n="project9_tag2">Simulación de procesos</span>
+                        <span data-i18n="project9_tag3">Molienda (Bond)</span>
+                        <span data-i18n="project9_tag4">Triaje XRT</span>
+                        <span data-i18n="project9_tag5">Vídeo técnico</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <h3 data-i18n="project8_title">Auditoría y plan de fiabilidad de maquinaria de corte de piedra natural</h3>
+                    <p data-i18n="project8_desc">Auditoría técnica in situ en una cantera: sierras de hilo diamantado y rozadora de cadena de segunda mano, sin documentación del fabricante. Fase 1 completada; fase 2 en curso.</p>
+                    <p data-i18n="project8_solve">Resuelve: averías repetidas por agua y lodo abrasivo, lubricación inadecuada, medidas de posición inexactas y falta de mantenimiento preventivo.</p>
+                    <p class="project-result" data-i18n="project8_result">Resultado: plan de acción priorizado, manual de mantenimiento preventivo por máquina con hojas de seguimiento, herramienta de cálculo de avance y recomendaciones de compra y de organización.</p>
+                    <div class="tech-tags">
+                        <span data-i18n="project8_tag1">Auditoría de máquinas</span>
+                        <span data-i18n="project8_tag2">Mantenimiento preventivo</span>
+                        <span data-i18n="project8_tag3">Plan de lubricación</span>
+                        <span data-i18n="project8_tag4">Instrumentación</span>
+                        <span data-i18n="project8_tag5">Cantera</span>
+                    </div>
+                </div>
                 <div class="portfolio-item">
                     <h3 data-i18n="project4_title">Automatización y SCADA (automatización industrial)</h3>
                     <p data-i18n="project4_desc">Diseño y programación de una línea de producción automatizada.</p>
@@ -470,14 +402,12 @@
                 <a href="aviso-legal.html" data-i18n="footer_legal">Aviso legal</a>
                 <span> · </span>
                 <a href="privacidad.html" data-i18n="footer_privacy">Política de privacidad</a>
-                <span> · </span>
-                <a href="pack-cafe.html" data-i18n="footer_web">Creación de webs desde 169 €</a>
             </p>
             <p data-i18n="footer_text">&copy; 2026 TecTeamLab - Ingeniería y mantenimiento industrial</p>
         </div>
     </footer>
 
-    <script src="translations.js?v=5"></script>
+    <script src="translations.js?v=9"></script>
     <script>
         document.getElementById("contact-form")?.addEventListener("submit", function (e) {
             e.preventDefault();

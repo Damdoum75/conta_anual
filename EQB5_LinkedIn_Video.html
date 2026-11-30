@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
 <title>Industrie 5.0 — Code Chiller · LinkedIn Animation</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Barlow+Condensed:wght@300;500;700;900&family=Barlow:wght@300;400;500&display=swap');
@@ -299,7 +300,10 @@ body::after {
   0%,100% { opacity: 1; }
   50% { opacity: 0.6; }
 }
-.valve-icon { font-size: 22px; }
+.valve-icon { display: grid; place-items: center; }
+.valve-icon svg { width: 22px; height: 22px; color: var(--teal); }
+.inline-icon { width: 14px; height: 14px; vertical-align: -2px; margin-right: 5px; }
+.result-icon { width: 20px; height: 20px; flex: 0 0 20px; }
 .valve-label { font-family: var(--mono); font-size: 9px; color: var(--muted); margin-top: 2px; }
 .valve-state { font-family: var(--display); font-size: 11px; font-weight: 700; margin-top: 4px; letter-spacing: 1px; }
 
@@ -588,27 +592,27 @@ body::after {
         <div class="card-label">⬡ Vannes · État du cycle</div>
         <div class="valve-row">
           <div class="valve-item active" id="v1">
-            <div class="valve-icon">🔄</div>
+            <div class="valve-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9A7 7 0 0 1 17 5l3 2M4 17l3 2a7 7 0 0 0 11.4-4"/></svg></div>
             <div class="valve-label">VANNE 1</div>
             <div class="valve-state" style="color:var(--teal)">CLEAN</div>
           </div>
           <div class="valve-item" id="v2">
-            <div class="valve-icon">🔄</div>
+            <div class="valve-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9A7 7 0 0 1 17 5l3 2M4 17l3 2a7 7 0 0 0 11.4-4"/></svg></div>
             <div class="valve-label">VANNE 2</div>
             <div class="valve-state" style="color:var(--green)">HOME</div>
           </div>
           <div class="valve-item" id="v3">
-            <div class="valve-icon">🔄</div>
+            <div class="valve-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9A7 7 0 0 1 17 5l3 2M4 17l3 2a7 7 0 0 0 11.4-4"/></svg></div>
             <div class="valve-label">VANNE 3</div>
             <div class="valve-state" style="color:var(--green)">HOME</div>
           </div>
           <div class="valve-item" id="v4">
-            <div class="valve-icon">🔄</div>
+            <div class="valve-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9A7 7 0 0 1 17 5l3 2M4 17l3 2a7 7 0 0 0 11.4-4"/></svg></div>
             <div class="valve-label">VANNE 4</div>
             <div class="valve-state" style="color:var(--green)">HOME</div>
           </div>
           <div class="valve-item" id="v5">
-            <div class="valve-icon">🔄</div>
+            <div class="valve-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9A7 7 0 0 1 17 5l3 2M4 17l3 2a7 7 0 0 0 11.4-4"/></svg></div>
             <div class="valve-label">VANNE 5</div>
             <div class="valve-state" style="color:var(--green)">HOME</div>
           </div>
@@ -698,7 +702,7 @@ body::after {
         <div class="top-sub">Analyse prédictive · D110 = 58% · Actif</div>
       </div>
       <div class="top-right">
-        <span class="status-badge badge-warn" id="badge2">⚠ MICRO-DÉRIVE DÉTECTÉE</span>
+        <span class="status-badge badge-warn" id="badge2"><svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 10 18H2L12 3Z"/><path d="M12 9v5m0 3h.01"/></svg>MICRO-DÉRIVE DÉTECTÉE</span>
         <div class="clock" id="clock2">16:47:22</div>
       </div>
     </div>
@@ -712,7 +716,7 @@ body::after {
 
       <!-- Métriques dégradées -->
       <div class="card">
-        <div class="card-label">⚠ Chiller · Anomalie détectée · Seuil D205 = 60%</div>
+        <div class="card-label"><svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 10 18H2L12 3Z"/><path d="M12 9v5m0 3h.01"/></svg>Chiller · Anomalie détectée · Seuil D205 = 60%</div>
         <div class="scan-effect" style="background:linear-gradient(90deg,transparent,rgba(255,149,0,0.6),transparent)"></div>
         <div class="metrics-grid">
           <div class="metric alert" id="m2-temp">
@@ -771,13 +775,13 @@ body::after {
 
       <!-- AI Analysis -->
       <div class="card">
-        <div class="card-label">🤖 Code Chiller · Analyse IA en cours…</div>
+        <div class="card-label"><svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V4h6v3M9 12h.01M15 12h.01M9 16h6M2 11v5m20-5v5"/></svg>Code Chiller · Analyse IA en cours…</div>
         <div style="font-family:var(--mono);font-size:11px;color:var(--muted);line-height:1.8">
           <div class="fade-item" id="ai1" style="color:var(--teal)">$ SCAN_REGISTERS(D100..D213)</div>
           <div class="fade-item" id="ai2">→ D110 = 58% <span style="color:var(--orange)">[SEUIL D205=60% → PROCHE]</span></div>
           <div class="fade-item" id="ai3">→ Δeff = -7.3% sur 4.2h <span style="color:var(--orange)">[MICRO-DÉRIVE]</span></div>
           <div class="fade-item" id="ai4">→ Projection: D110 ≥ 60% dans ~38 min</div>
-          <div class="fade-item" id="ai5" style="color:var(--orange)">⚡ Encrassement circuit détecté</div>
+          <div class="fade-item" id="ai5" style="color:var(--orange)"><svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 2-3 9h7l-6 11 2-9H6l7-11Z"/></svg>Encrassement circuit détecté</div>
           <div class="fade-item" id="ai6" style="color:var(--orange)">   Couche calcaire estimée: 0.3mm</div>
           <div class="fade-item" id="ai7" style="color:var(--text)">→ Calcul fenêtre optimale nettoyage…</div>
           <div class="fade-item" id="ai8" style="color:var(--green)">✓ Micro-pause disponible: T+8 min</div>
@@ -788,7 +792,7 @@ body::after {
       <div class="card graph-card">
         <div class="graph-header">
           <div class="graph-title">Dérive thermique détectée · Code Chiller</div>
-          <div style="font-family:var(--mono);font-size:11px;color:var(--orange);animation:badgePulse 1.5s infinite">⚠ ANOMALIE CONFIRMÉE</div>
+          <div style="font-family:var(--mono);font-size:11px;color:var(--orange);animation:badgePulse 1.5s infinite"><svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 10 18H2L12 3Z"/><path d="M12 9v5m0 3h.01"/></svg>ANOMALIE CONFIRMÉE</div>
         </div>
         <div class="graph-area" style="position:relative">
           <svg class="graph-svg" viewBox="0 0 900 100" preserveAspectRatio="none">
@@ -844,7 +848,7 @@ body::after {
         <div class="top-sub">Cycle automatisé · Durée estimée : 4 min</div>
       </div>
       <div class="top-right">
-        <span class="status-badge badge-action" id="badge3">🔄 NETTOYAGE EN COURS</span>
+        <span class="status-badge badge-action" id="badge3"><svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9A7 7 0 0 1 17 5l3 2M4 17l3 2a7 7 0 0 0 11.4-4"/></svg>NETTOYAGE EN COURS</span>
         <div class="clock" id="clock3">16:55:18</div>
       </div>
     </div>
@@ -858,7 +862,7 @@ body::after {
 
       <!-- Métriques en restauration -->
       <div class="card" style="border-color:rgba(0,212,200,0.3);box-shadow:0 0 30px rgba(0,212,200,0.06)">
-        <div class="card-label">🔄 Restauration thermique · Cycle automatisé</div>
+        <div class="card-label"><svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9A7 7 0 0 1 17 5l3 2M4 17l3 2a7 7 0 0 0 11.4-4"/></svg>Restauration thermique · Cycle automatisé</div>
         <div class="cleaning-beam"></div>
         <div class="metrics-grid">
           <div class="metric">
@@ -917,24 +921,24 @@ body::after {
 
       <!-- Résultats -->
       <div class="card">
-        <div class="card-label">✅ Résultats · Zéro interruption production</div>
+        <div class="card-label"><svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16 9"/></svg>Résultats · Zéro interruption production</div>
         <div style="display:flex;flex-direction:column;gap:10px">
           <div class="fade-item visible" style="display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--green-glow);border:1px solid rgba(0,255,136,0.2);border-radius:6px">
-            <span style="font-size:18px">📉</span>
+            <svg class="result-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v16h18"/><path d="m7 9 4 4 3-3 5 5"/><path d="M15 15h4v-4"/></svg>
             <div>
               <div style="font-family:var(--display);font-size:16px;font-weight:700;color:var(--green)">Zéro arrêt d'urgence</div>
               <div style="font-size:11px;color:var(--muted)">Panne thermique évitée — surchauffe prévenue</div>
             </div>
           </div>
           <div class="fade-item visible" style="transition-delay:0.2s;display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--blue-glow);border:1px solid rgba(0,180,255,0.2);border-radius:6px">
-            <span style="font-size:18px">⚡</span>
+            <svg class="result-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 2-3 9h7l-6 11 2-9H6l7-11Z"/></svg>
             <div>
               <div style="font-family:var(--display);font-size:16px;font-weight:700;color:var(--blue)">−15% consommation</div>
               <div style="font-size:11px;color:var(--muted)">Circuit propre = échange thermique optimal</div>
             </div>
           </div>
           <div class="fade-item visible" style="transition-delay:0.4s;display:flex;align-items:center;gap:10px;padding:10px 12px;background:rgba(227,179,65,0.08);border:1px solid rgba(227,179,65,0.2);border-radius:6px">
-            <span style="font-size:18px">⚙️</span>
+            <svg class="result-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.6a8 8 0 0 1-1.5.9L16 20.7h-2.8l-.3-1.8a8 8 0 0 1-1.7-.7l-1.6.8-1.8-2.1 1.2-1.4a7 7 0 0 1-.2-1.8l-1.5-1 1-2.6 1.8.2a8 8 0 0 1 1.2-1.1l-.1-1.8 2.7-.8.9 1.6a8 8 0 0 1 1.8.1l1-1.4 2.4 1.5-.5 1.7a8 8 0 0 1 .8 1.6l1.7.4v2.8l-1.8.2a8 8 0 0 1-.9 1.5Z"/></svg>
             <div>
               <div style="font-family:var(--display);font-size:16px;font-weight:700;color:var(--amber)">+40% durée de vie</div>
               <div style="font-size:11px;color:var(--muted)">Chiller préservé — interventions humaines −80%</div>

@@ -4,9 +4,6 @@ const translations = {
     nav_industry: "Industria",
     nav_portfolio: "Proyectos",
     nav_contact: "Contacto",
-    promo_title: "Creación de web desde 169€ (dominio y hosting incluidos)",
-    promo_subtitle: "Y solo 4,8€/mes de gestión a partir del año 2 • Sin permanencia • Cancela cuando quieras",
-    promo_btn: "Ver la oferta",
     hero_title: "Ingeniería y mantenimiento industrial: menos averías, más producción",
     hero_subtitle: "Auditoría de máquinas, mantenimiento preventivo, SCADA y automatización PLC (Siemens), CAD/CAM y CNC. Modernizamos su planta en Alicante y toda España.",
     hero_cta: "Solicitar auditoría de máquina",
@@ -32,9 +29,9 @@ const translations = {
     sectors_desc: "Alicante y Comunidad Valenciana. Sectores: canteras y áridos, extracción, transformación de materiales y talleres mecánicos.",
     digital_title: "Soluciones digitales",
     digital_intro: "Cuando el proyecto lo requiere, aportamos software a medida, tratamiento de datos e inteligencia artificial.",
-    lab_card_title: "🏭 Laboratorio TecTeamLab – I+D y Pruebas de Concepto (POC)",
+    lab_card_title: "Laboratorio TecTeamLab – I+D y Pruebas de Concepto (POC)",
     lab_card_desc: "Descubra nuestras simulaciones industriales en tiempo real y demostradores de IA aplicada al mantenimiento. Vea cómo transformamos los datos de sus máquinas sin intrusión.",
-    lab_card_cta: "Acceder al Lab ➔",
+    lab_card_cta: "Acceder al Lab",
     lab_meta_title: "Lab Innovación 4.0 y Mantenimiento Predictivo IA | TecTeamLab",
     lab_meta_description: "Descubra nuestros demostradores de Industria 4.0: simulación IA en tiempo real, cálculo OEE (TRS), retrofit de máquinas existentes y extracción segura OPC UA.",
     lab_h1: "Laboratorio de Innovación Industrial 4.0: Demostradores y Simulaciones IA",
@@ -72,6 +69,24 @@ const translations = {
     service4_title: "Consultoría RGPD",
     service4_desc: "Cumplimiento de datos y experiencia en privacidad",
     portfolio_title: "Proyectos Recientes",
+    project9_title: "Planta de oro sin cianuro (simulación y dimensionado)",
+    project9_desc: "Simulador interactivo, revisión técnica y vídeo explicativo de un proceso físico de recuperación de oro, para un cliente alemán.",
+    project9_solve: "Resuelve: hacer comprensible y verificable para inversores un proceso sin químicos: capacidad real de los equipos, efecto del triaje XRT e hipótesis pendientes de validar.",
+    project9_result: "Resultado: capacidad realista de la planta (14 t/h en lugar de 20 t/h), errores de cálculo corregidos antes de la presentación y plan de ensayos para validar recuperación y XRT.",
+    project9_tag1: "Metalurgia",
+    project9_tag2: "Simulación de procesos",
+    project9_tag3: "Molienda (Bond)",
+    project9_tag4: "Triaje XRT",
+    project9_tag5: "Vídeo técnico",
+    project8_title: "Auditoría y plan de fiabilidad de maquinaria de corte de piedra natural",
+    project8_desc: "Auditoría técnica in situ en una cantera: sierras de hilo diamantado y rozadora de cadena de segunda mano, sin documentación del fabricante. Fase 1 completada; fase 2 en curso.",
+    project8_solve: "Resuelve: averías repetidas por agua y lodo abrasivo, lubricación inadecuada, medidas de posición inexactas y falta de mantenimiento preventivo.",
+    project8_result: "Resultado: plan de acción priorizado, manual de mantenimiento preventivo por máquina con hojas de seguimiento, herramienta de cálculo de avance y recomendaciones de compra y de organización.",
+    project8_tag1: "Auditoría de máquinas",
+    project8_tag2: "Mantenimiento preventivo",
+    project8_tag3: "Plan de lubricación",
+    project8_tag4: "Instrumentación",
+    project8_tag5: "Cantera",
     project4_title: "Automatización y SCADA (automatización industrial)",
     project4_desc: "Diseño y programación de una línea de producción automatizada.",
     project4_solve: "Resuelve: optimización de procesos, control en tiempo real y reducción de paradas.",
@@ -116,7 +131,6 @@ const translations = {
     footer_exp: "Más de 28 años de experiencia en ingeniería y mantenimiento industrial.",
     footer_legal: "Aviso legal",
     footer_privacy: "Política de privacidad",
-    footer_web: "Creación de webs desde 169 €",
     footer_text: "© 2026 TecTeamLab - Ingeniería y mantenimiento industrial"
   },
   en: {
@@ -124,9 +138,6 @@ const translations = {
     nav_industry: "Industry",
     nav_portfolio: "Projects",
     nav_contact: "Contact",
-    promo_title: "Website Creation from 169€ (domain and hosting included)",
-    promo_subtitle: "And only 4.8€/month to manage from year 2 • No commitment • Cancel anytime",
-    promo_btn: "Discover the offer",
     hero_title: "Industrial engineering & maintenance: fewer breakdowns, more output",
     hero_subtitle: "Machine audits, preventive maintenance, SCADA and PLC automation (Siemens), CAD/CAM and CNC. We modernise your plant in Alicante and across Spain.",
     hero_cta: "Request a machine audit",
@@ -152,9 +163,9 @@ const translations = {
     sectors_desc: "Alicante and the Valencian Community. Sectors: quarries and aggregates, extraction, material processing and mechanical workshops.",
     digital_title: "Digital solutions",
     digital_intro: "When the project needs it, we add custom software, data processing and artificial intelligence.",
-    lab_card_title: "🏭 TecTeamLab Lab – R&D & Proof of Concept (POC)",
+    lab_card_title: "TecTeamLab Lab – R&D & Proof of Concept (POC)",
     lab_card_desc: "Explore our real-time industrial simulations and AI demonstrators for maintenance. See how we transform your machine data without intrusion.",
-    lab_card_cta: "Access the Lab ➔",
+    lab_card_cta: "Access the Lab",
     lab_meta_title: "Innovation Lab 4.0 & Predictive Maintenance AI | TecTeamLab",
     lab_meta_description: "Explore our Industry 4.0 demonstrators: real-time AI simulation, OEE (TRS) calculation, retrofit for existing machines, and secure OPC UA data extraction.",
     lab_h1: "Industry 4.0 Innovation Lab: AI Demonstrators & Real-Time Simulations",
@@ -192,6 +203,24 @@ const translations = {
     service4_title: "GDPR Consulting",
     service4_desc: "Data compliance and privacy regulation expertise",
     portfolio_title: "Recent Projects",
+    project9_title: "Cyanide-free gold plant (simulation and sizing)",
+    project9_desc: "Interactive simulator, technical review and explainer video of a physical gold-recovery process, for a German client.",
+    project9_solve: "Solves: making a chemical-free process understandable and verifiable for investors: real equipment capacity, effect of XRT sorting and assumptions still to be validated.",
+    project9_result: "Result: realistic plant capacity (14 t/h instead of 20 t/h), calculation errors fixed before the presentation, and a test plan to validate recovery and XRT.",
+    project9_tag1: "Metallurgy",
+    project9_tag2: "Process simulation",
+    project9_tag3: "Grinding (Bond)",
+    project9_tag4: "XRT sorting",
+    project9_tag5: "Technical video",
+    project8_title: "Reliability Audit & Plan for Natural Stone Cutting Machinery",
+    project8_desc: "On-site technical audit at a quarry: second-hand diamond wire saws and chain saw, with no manufacturer documentation. Phase 1 completed; phase 2 in progress.",
+    project8_solve: "Solves: repeated breakdowns caused by abrasive water and sludge, inadequate lubrication, inaccurate position measurements and a lack of preventive maintenance.",
+    project8_result: "Result: prioritised action plan, per-machine preventive maintenance manual with tracking sheets, feed-rate calculation tool, and purchasing and organisational recommendations.",
+    project8_tag1: "Machine audit",
+    project8_tag2: "Preventive maintenance",
+    project8_tag3: "Lubrication plan",
+    project8_tag4: "Instrumentation",
+    project8_tag5: "Quarry",
     project4_title: "Automation & SCADA (industrial automation)",
     project4_desc: "Design and programming of an automated production line.",
     project4_solve: "Solves: process optimisation, real-time monitoring and reduced downtime.",
@@ -236,7 +265,6 @@ const translations = {
     footer_exp: "Over 28 years of experience in industrial engineering and maintenance.",
     footer_legal: "Legal notice",
     footer_privacy: "Privacy policy",
-    footer_web: "Website creation from 169 €",
     footer_text: "© 2026 TecTeamLab - Industrial Engineering & Maintenance"
   },
   fr: {
@@ -244,9 +272,6 @@ const translations = {
     nav_industry: "Industrie",
     nav_portfolio: "Projets",
     nav_contact: "Contact",
-    promo_title: "Création de site web dès 169€ (domaine et hébergement inclus)",
-    promo_subtitle: "Et seulement 4,8€/mois pour la gestion à partir de l'an 2 • Sans engagement • Résiliable à tout moment",
-    promo_btn: "Découvrir l'offre",
     hero_title: "Ingénierie et maintenance industrielle : moins de pannes, plus de production",
     hero_subtitle: "Audit de machines, maintenance préventive, SCADA et automatisation PLC (Siemens), CAD/CAM et CNC. Nous modernisons votre usine à Alicante et dans toute l'Espagne.",
     hero_cta: "Demander un audit machine",
@@ -272,9 +297,9 @@ const translations = {
     sectors_desc: "Alicante et la Communauté valencienne. Secteurs : carrières et granulats, extraction, transformation de matériaux et ateliers mécaniques.",
     digital_title: "Solutions numériques",
     digital_intro: "Quand le projet l'exige, nous apportons du logiciel sur mesure, du traitement de données et de l'IA.",
-    lab_card_title: "🏭 Le Laboratoire TecTeamLab – R&D et Preuves de Concept (POC)",
+    lab_card_title: "Le Laboratoire TecTeamLab – R&D et Preuves de Concept (POC)",
     lab_card_desc: "Découvrez nos simulations industrielles en temps réel et nos démonstrateurs d'Intelligence Artificielle appliquée à la maintenance. Voyez comment nous transformons les données de vos machines sans intrusion.",
-    lab_card_cta: "Accéder au Lab ➔",
+    lab_card_cta: "Accéder au Lab",
     lab_meta_title: "Lab Innovation 4.0 et Maintenance Prédictive IA | TecTeamLab",
     lab_meta_description: "Découvrez nos démonstrateurs industriels 4.0 : simulation IA en temps réel, calcul du TRS, retrofit de machines existantes et extraction OPC UA sécurisée.",
     lab_h1: "Laboratoire d'Innovation Industrielle 4.0 : Démonstrateurs et Simulations IA",
@@ -312,6 +337,24 @@ const translations = {
     service4_title: "Conseil RGPD",
     service4_desc: "Conformité des données et expertise en protection de la vie privée",
     portfolio_title: "Projets Récents",
+    project9_title: "Usine d'or sans cyanure (simulation et dimensionnement)",
+    project9_desc: "Simulateur interactif, revue technique et vidéo pédagogique d'un procédé physique de récupération de l'or, pour un client allemand.",
+    project9_solve: "Résout : rendre un procédé sans produits chimiques compréhensible et vérifiable pour des investisseurs : capacité réelle des machines, effet du tri XRT et hypothèses à valider.",
+    project9_result: "Résultat : capacité réaliste de l'usine (14 t/h au lieu de 20 t/h), erreurs de calcul corrigées avant la présentation et plan d'essais pour valider récupération et XRT.",
+    project9_tag1: "Métallurgie",
+    project9_tag2: "Simulation de procédé",
+    project9_tag3: "Broyage (Bond)",
+    project9_tag4: "Tri XRT",
+    project9_tag5: "Vidéo technique",
+    project8_title: "Audit et plan de fiabilité des machines de découpe de pierre naturelle",
+    project8_desc: "Audit technique sur site dans une carrière : scies à fil diamanté et haveuse à chaîne d'occasion, sans documentation du fabricant. Phase 1 terminée ; phase 2 en cours.",
+    project8_solve: "Résout : pannes répétées dues à l'eau et aux boues abrasives, lubrification inadaptée, mesures de position imprécises et absence de maintenance préventive.",
+    project8_result: "Résultat : plan d'action priorisé, manuel de maintenance préventive par machine avec fiches de suivi, outil de calcul d'avance, et recommandations d'achat et d'organisation.",
+    project8_tag1: "Audit de machines",
+    project8_tag2: "Maintenance préventive",
+    project8_tag3: "Plan de lubrification",
+    project8_tag4: "Instrumentation",
+    project8_tag5: "Carrière",
     project4_title: "Automatisation & SCADA (automatisation industrielle)",
     project4_desc: "Conception et programmation d'une ligne de production automatisée.",
     project4_solve: "Résout : optimisation des processus, contrôle en temps réel et réduction des temps d'arrêt.",
@@ -356,7 +399,6 @@ const translations = {
     footer_exp: "Plus de 28 ans d'expérience en ingénierie et maintenance industrielle.",
     footer_legal: "Mentions légales",
     footer_privacy: "Politique de confidentialité",
-    footer_web: "Création de sites web dès 169 €",
     footer_text: "© 2026 TecTeamLab - Ingénierie et maintenance industrielle"
   },
   ar: {
@@ -364,9 +406,6 @@ const translations = {
     nav_industry: "الصناعة",
     nav_portfolio: "المشاريع",
     nav_contact: "تواصل معنا",
-    promo_title: "إنشاء موقع ويب ابتداءً من 169€ (يشمل النطاق والاستضافة)",
-    promo_subtitle: "وفقط 4.8€ شهرياً للإدارة ابتداءً من السنة الثانية • بدون التزام • إلغاء في أي وقت",
-    promo_btn: "اكتشف العرض",
     hero_title: "الهندسة والصيانة الصناعية: أعطال أقل وإنتاج أكثر",
     hero_subtitle: "تدقيق الآلات، الصيانة الوقائية، SCADA وأتمتة PLC (Siemens)، CAD/CAM وCNC. نحدّث مصنعك في أليكانتي وجميع أنحاء إسبانيا.",
     hero_cta: "اطلب تدقيقاً للآلة",
@@ -392,9 +431,9 @@ const translations = {
     sectors_desc: "أليكانتي ومنطقة فالنسيا. القطاعات: المقالع والحصى، الاستخراج، تحويل المواد والورشات الميكانيكية.",
     digital_title: "حلول رقمية",
     digital_intro: "عندما يتطلب المشروع ذلك، نوفّر برمجيات مخصصة ومعالجة بيانات وذكاءً اصطناعياً.",
-    lab_card_title: "🏭 مختبر TecTeamLab – البحث والتطوير وإثبات المفهوم (POC)",
+    lab_card_title: "مختبر TecTeamLab – البحث والتطوير وإثبات المفهوم (POC)",
     lab_card_desc: "اكتشف محاكاة صناعية مباشرة وعروضاً توضيحية للذكاء الاصطناعي في الصيانة. شاهد كيف نحول بيانات آلاتك دون أي تدخل في أنظمتك.",
-    lab_card_cta: "الدخول إلى المختبر ➔",
+    lab_card_cta: "الدخول إلى المختبر",
     lab_meta_title: "مختبر ابتكار 4.0 وصيانة تنبؤية بالذكاء الاصطناعي | TecTeamLab",
     lab_meta_description: "اكتشف عروض الصناعة 4.0: محاكاة ذكاء اصطناعي لحظية، حساب OEE (TRS)، تحديث معدات قائمة دون استبدال، واستخراج بيانات OPC UA بشكل آمن.",
     lab_h1: "مختبر الابتكار الصناعي 4.0: عروض توضيحية ومحاكاة ذكاء اصطناعي",
@@ -432,6 +471,24 @@ const translations = {
     service4_title: "استشارات GDPR",
     service4_desc: "الامتثال وحماية البيانات والخصوصية",
     portfolio_title: "أحدث المشاريع",
+    project9_title: "مصنع ذهب بدون سيانيد (محاكاة وتحديد الأبعاد)",
+    project9_desc: "محاكي تفاعلي ومراجعة تقنية وفيديو توضيحي لعملية استخلاص فيزيائية للذهب، لعميل ألماني.",
+    project9_solve: "يحل: جعل عملية خالية من الكيماويات مفهومة وقابلة للتحقق للمستثمرين: القدرة الفعلية للمعدات، وأثر الفرز بالأشعة السينية XRT، والافتراضات التي لا تزال بحاجة إلى تحقق.",
+    project9_result: "النتيجة: قدرة واقعية للمصنع (14 طن/ساعة بدل 20 طن/ساعة)، وتصحيح أخطاء الحساب قبل العرض، وخطة اختبارات للتحقق من نسبة الاستخلاص وXRT.",
+    project9_tag1: "علم المعادن",
+    project9_tag2: "محاكاة العمليات",
+    project9_tag3: "الطحن (Bond)",
+    project9_tag4: "الفرز بالأشعة السينية XRT",
+    project9_tag5: "فيديو تقني",
+    project8_title: "تدقيق وخطة موثوقية لآلات قطع الحجر الطبيعي",
+    project8_desc: "تدقيق تقني ميداني في محجر: مناشير سلك ماسي وآلة قطع بالسلسلة مستعملة، بدون وثائق من الشركة المصنّعة. اكتملت المرحلة الأولى؛ والمرحلة الثانية جارية.",
+    project8_solve: "يحل: الأعطال المتكررة بسبب الماء والطين الكاشط، والتزييت غير المناسب، وقياسات الموضع غير الدقيقة، وغياب الصيانة الوقائية.",
+    project8_result: "النتيجة: خطة عمل ذات أولويات، ودليل صيانة وقائية لكل آلة مع أوراق متابعة، وأداة لحساب معدل التغذية، وتوصيات بالشراء والتنظيم.",
+    project8_tag1: "تدقيق الآلات",
+    project8_tag2: "الصيانة الوقائية",
+    project8_tag3: "خطة التزييت",
+    project8_tag4: "الأجهزة والقياس",
+    project8_tag5: "المحجر",
     project4_title: "الأتمتة وSCADA (الأتمتة الصناعية)",
     project4_desc: "تصميم وبرمجة خط إنتاج مؤتمت بالكامل.",
     project4_solve: "يحل: تحسين العمليات، المراقبة اللحظية، وتقليل التوقفات.",
@@ -476,7 +533,6 @@ const translations = {
     footer_exp: "أكثر من 28 عاماً من الخبرة في الهندسة والصيانة الصناعية.",
     footer_legal: "الإشعار القانوني",
     footer_privacy: "سياسة الخصوصية",
-    footer_web: "إنشاء مواقع الويب من 169 €",
     footer_text: "© 2026 TecTeamLab - الهندسة والصيانة الصناعية"
   }
 };
@@ -489,11 +545,8 @@ function getInitialLang() {
   const saved = localStorage.getItem("lang");
   if (saved && translations[saved]) return saved;
 
-  const nav = (navigator.language || "es").toLowerCase();
-  if (nav.startsWith("es")) return "es";
-  if (nav.startsWith("fr")) return "fr";
-  if (nav.startsWith("ar")) return "ar";
-  if (nav.startsWith("en")) return "en";
+  // Por defecto se sirve español para que la URL "/" y su canonical coincidan
+  // siempre con el contenido (evita que un rastreador indexe otro idioma).
   return "es";
 }
 
@@ -503,8 +556,18 @@ function applyLang(lang) {
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
 
   const u = new URL(window.location.href);
-  u.searchParams.set("lang", lang);
+  if (lang === "es") {
+    u.searchParams.delete("lang");
+  } else {
+    u.searchParams.set("lang", lang);
+  }
   window.history.replaceState({}, "", u.toString());
+
+  // La URL canónica debe apuntar al idioma realmente servido (SEO / hreflang).
+  const canonical = document.querySelector('link[rel="canonical"]');
+  if (canonical) {
+    canonical.setAttribute("href", u.origin + u.pathname + u.search);
+  }
 
   const nodes = document.querySelectorAll("[data-i18n]");
   nodes.forEach((el) => {
